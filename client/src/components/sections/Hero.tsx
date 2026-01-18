@@ -43,12 +43,14 @@ export function Hero() {
             <Button 
               size="lg" 
               className="bg-primary hover:bg-primary/90 text-white px-8 py-6 text-lg rounded-sm w-full sm:w-auto font-semibold border-2 border-transparent"
+              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
             >
               Request a Quote
             </Button>
             <Button 
               size="lg" 
               className="bg-destructive hover:bg-destructive/90 text-white px-8 py-6 text-lg rounded-sm w-full sm:w-auto font-semibold shadow-lg shadow-destructive/20"
+              onClick={() => window.location.href = 'tel:+16045557890'}
             >
               Emergency Call
             </Button>

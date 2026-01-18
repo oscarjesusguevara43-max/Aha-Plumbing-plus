@@ -91,7 +91,11 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-4 text-gray-400 text-sm">
              <span>Accepted Payment Methods:</span>
-             <span className="font-medium text-white">Visa • MasterCard • Interac</span>
+             <div className="flex items-center gap-3 bg-white/5 px-3 py-1 rounded">
+               <span className="font-medium text-white">Visa • MasterCard • Interac</span>
+               <div className="w-px h-4 bg-white/20" />
+               <span className="text-xs bg-destructive text-white px-2 py-0.5 rounded font-bold animate-pulse">Pay Bill Online</span>
+             </div>
           </div>
         </div>
       </div>

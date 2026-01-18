@@ -63,7 +63,11 @@ export function Services() {
                   </CardDescription>
                 </CardContent>
                 <CardFooter>
-                  <Button variant="ghost" className="p-0 text-destructive hover:text-destructive/80 hover:bg-transparent font-semibold group-hover:translate-x-1 transition-transform">
+                  <Button 
+                    variant="ghost" 
+                    className="p-0 text-destructive hover:text-destructive/80 hover:bg-transparent font-semibold group-hover:translate-x-1 transition-transform"
+                    onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                  >
                     Learn More <ArrowRight className="w-4 h-4 ml-1" />
                   </Button>
                 </CardFooter>
