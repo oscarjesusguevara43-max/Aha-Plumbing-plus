@@ -40,7 +40,7 @@ export function Navbar() {
               <img 
                 src={logoImg} 
                 alt="Aha Plumbing Logo" 
-                className="h-12 w-auto object-contain rounded"
+                className="h-12 w-auto object-contain rounded mix-blend-multiply"
               />
             </a>
           </Link>

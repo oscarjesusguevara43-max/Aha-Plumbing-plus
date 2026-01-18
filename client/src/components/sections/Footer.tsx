@@ -14,7 +14,7 @@ export function Footer() {
               <img 
                 src={logoImg} 
                 alt="Aha Plumbing Logo" 
-                className="h-10 w-auto object-contain rounded brightness-110"
+                className="h-10 w-auto object-contain rounded brightness-110 mix-blend-screen"
               />
             </div>
             <p className="text-gray-300 leading-relaxed mb-6">
