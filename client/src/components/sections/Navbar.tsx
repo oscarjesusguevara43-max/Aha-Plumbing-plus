@@ -50,6 +50,12 @@ export function Navbar() {
               <a
                 key={link.name}
                 href={link.href}
+                onClick={(e) => {
+                  if (link.href.startsWith('#')) {
+                    e.preventDefault();
+                    document.querySelector(link.href)?.scrollIntoView({ behavior: 'smooth' });
+                  }
+                }}
                 className={cn(
                   "font-medium text-sm hover:text-destructive transition-colors uppercase tracking-wide",
                   scrolled ? "text-primary" : "text-white/90"
@@ -61,6 +67,7 @@ export function Navbar() {
             <Button 
               className="bg-destructive hover:bg-destructive/90 text-white font-bold"
               size="sm"
+              onClick={() => window.location.href = 'tel:+16045557890'}
             >
               <Phone className="w-4 h-4 mr-2" />
               (604) 555-7890
@@ -91,12 +98,25 @@ export function Navbar() {
                 key={link.name}
                 href={link.href}
                 className="text-primary font-medium text-lg py-2 border-b border-gray-100"
-                onClick={() => setIsOpen(false)}
+                onClick={(e) => {
+                  setIsOpen(false);
+                  if (link.href.startsWith('#')) {
+                    e.preventDefault();
+                    document.querySelector(link.href)?.scrollIntoView({ behavior: 'smooth' });
+                  }
+                }}
               >
                 {link.name}
               </a>
             ))}
-            <Button className="w-full bg-destructive text-white mt-4" size="lg">
+            <Button 
+              className="w-full bg-destructive text-white mt-4" 
+              size="lg"
+              onClick={() => {
+                setIsOpen(false);
+                window.location.href = 'tel:+16045557890';
+              }}
+            >
               <Phone className="w-4 h-4 mr-2" />
               Emergency Call
             </Button>

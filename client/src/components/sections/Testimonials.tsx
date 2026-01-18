@@ -6,6 +6,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { Star, User } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const reviews = [
   {
@@ -66,6 +67,16 @@ export function Testimonials() {
           <CarouselPrevious className="hidden md:flex -left-12 border-primary text-primary hover:bg-primary hover:text-white" />
           <CarouselNext className="hidden md:flex -right-12 border-primary text-primary hover:bg-primary hover:text-white" />
         </Carousel>
+
+        <div className="text-center mt-12">
+          <Button 
+            variant="outline" 
+            className="border-primary text-primary hover:bg-primary hover:text-white font-bold px-8 py-6"
+            onClick={() => window.open('https://search.google.com/local/writereview?placeid=ChIJY2-GuHDZlVQRipvzOubmAA0', '_blank')}
+          >
+            Leave a Review
+          </Button>
+        </div>
       </div>
     </section>
   );

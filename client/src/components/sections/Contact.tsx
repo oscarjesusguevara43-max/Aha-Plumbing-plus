@@ -84,6 +84,14 @@ export function Contact() {
                     +1 (604) 555-7890
                   </a>
                   <p className="text-destructive font-medium mt-1">Available 24/7 for Emergencies</p>
+                  <Button 
+                    size="sm" 
+                    variant="outline" 
+                    className="mt-4 border-white text-white hover:bg-white hover:text-primary font-bold"
+                    onClick={() => window.location.href = 'tel:+16045557890'}
+                  >
+                    Call Now
+                  </Button>
                 </div>
               </div>
 
