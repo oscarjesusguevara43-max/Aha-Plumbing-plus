@@ -8,7 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
 import { Phone, MapPin, Mail, Clock } from "lucide-react";
-import bgTools from "@assets/stock_images/plumbing_tools_on_a__45c4a738.jpg";
+import bgTools from "/attached_assets/plomero-en-medellin-24_1768703237192.jpg";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),

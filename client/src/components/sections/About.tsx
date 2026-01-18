@@ -1,5 +1,5 @@
 import { CheckCircle, Shield, Clock, Award } from "lucide-react";
-import founderImage from "@assets/stock_images/professional_plumber_085cea47.jpg";
+import founderImage from "/attached_assets/plumber-doing-maintenance-jobs-for-water-and-heating-systems-H_1768703237117.jpg";
 import { motion } from "framer-motion";
 
 export function About() {

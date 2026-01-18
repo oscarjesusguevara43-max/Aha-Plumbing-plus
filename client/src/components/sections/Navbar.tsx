@@ -35,12 +35,11 @@ export function Navbar() {
         <div className="flex items-center justify-between">
           <Link href="/">
             <a className="flex items-center gap-2">
-              <div className="bg-primary p-2 rounded-sm">
-                <span className="text-white font-heading font-bold text-xl leading-none">Aha</span>
-              </div>
-              <span className={cn("font-heading font-bold text-xl", scrolled ? "text-primary" : "text-white")}>
-                Plumbing & Heating
-              </span>
+              <img 
+                src="/attached_assets/Screenshot_20260117-222214_(1)_1768703195469.jpg" 
+                alt="Aha Plumbing Logo" 
+                className="h-12 w-auto object-contain rounded"
+              />
             </a>
           </Link>
 

@@ -9,12 +9,11 @@ export function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-6">
-              <div className="bg-white/10 p-2 rounded-sm">
-                <span className="text-white font-heading font-bold text-xl leading-none">Aha</span>
-              </div>
-              <span className="font-heading font-bold text-xl">
-                Plumbing & Heating
-              </span>
+              <img 
+                src="/attached_assets/Screenshot_20260117-222214_(1)_1768703195469.jpg" 
+                alt="Aha Plumbing Logo" 
+                className="h-10 w-auto object-contain rounded brightness-110"
+              />
             </div>
             <p className="text-gray-300 leading-relaxed mb-6">
               Serving Surrey and the Lower Mainland with integrity, quality, and fair pricing. Your trusted local plumbing experts.

@@ -1,7 +1,7 @@
 import { ArrowDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
-import heroImage from "@assets/stock_images/professional_plumber_87f6171c.jpg";
+import heroImage from "/attached_assets/plomero-en-medellin_1768703237079.jpg";
 
 export function Hero() {
   return (
