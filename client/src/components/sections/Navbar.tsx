@@ -4,6 +4,8 @@ import { Menu, X, Phone, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
+import logoImg from "@assets/Screenshot_20260117-222214_(1)_1768703195469.jpg";
+
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -36,7 +38,7 @@ export function Navbar() {
           <Link href="/">
             <a className="flex items-center gap-2">
               <img 
-                src="/attached_assets/Screenshot_20260117-222214_(1)_1768703195469.jpg" 
+                src={logoImg} 
                 alt="Aha Plumbing Logo" 
                 className="h-12 w-auto object-contain rounded"
               />

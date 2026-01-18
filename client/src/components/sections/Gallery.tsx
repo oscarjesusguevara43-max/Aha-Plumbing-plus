@@ -2,11 +2,11 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
 
-import img1 from "/attached_assets/plumber-scaled_1768703236842.jpg";
-import img2 from "/attached_assets/Screenshot_20260117-222314_(1)_1768703195552.jpg";
-import img3 from "/attached_assets/Jobs-That-Need-a-Plumber-Norwich_1768703237024.jpg";
-import img4 from "/attached_assets/un-hombre-instala-un-sistema-de-calefacción-en-una-casa-y-revi_1768703237154.jpg";
-import img5 from "/attached_assets/plomero-en-medellin-24_1768703237192.jpg";
+import img1 from "@assets/plumber-scaled_1768703236842.jpg";
+import img2 from "@assets/Screenshot_20260117-222314_(1)_1768703195552.jpg";
+import img3 from "@assets/Jobs-That-Need-a-Plumber-Norwich_1768703237024.jpg";
+import img4 from "@assets/un-hombre-instala-un-sistema-de-calefacción-en-una-casa-y-revi_1768703237154.jpg";
+import img5 from "@assets/plomero-en-medellin-24_1768703237192.jpg";
 
 const galleryImages = [
   { src: img1, alt: "Modern Bathroom Installation", span: "row-span-2" },

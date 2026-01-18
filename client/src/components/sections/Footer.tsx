@@ -1,5 +1,7 @@
 import { Facebook, Instagram, Phone, Mail, MapPin, Clock } from "lucide-react";
 
+import logoImg from "@assets/Screenshot_20260117-222214_(1)_1768703195469.jpg";
+
 export function Footer() {
   return (
     <footer className="bg-primary text-white pt-20 pb-10">
@@ -10,7 +12,7 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-6">
               <img 
-                src="/attached_assets/Screenshot_20260117-222214_(1)_1768703195469.jpg" 
+                src={logoImg} 
                 alt="Aha Plumbing Logo" 
                 className="h-10 w-auto object-contain rounded brightness-110"
               />
